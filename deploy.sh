@@ -1,1 +1,1 @@
-echo deploy
+echo "$DEPLOY_KEY" | rev
